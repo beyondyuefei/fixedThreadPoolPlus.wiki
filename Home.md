@@ -1,5 +1,4 @@
-`   // test
-    public static void main(String[] args) throws Exception {
+`      public static void main(String[] args) throws Exception {
         //共10个线程资源，且没有缓冲队列，方便直接报错
         Executor ex = FixedThreadPoolPlus.newFixedThreadPools(10, 0, "test-thredpool-plus",
                 "FixedThreadPoolPlus");
